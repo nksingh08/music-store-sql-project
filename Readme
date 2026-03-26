@@ -1,0 +1,81 @@
+# 🎵 Music Store SQL Analysis (Chinook Database)
+
+## 📌 Project Overview
+
+This project focuses on analyzing a music store database using SQL.
+It demonstrates how to extract meaningful insights from relational data such as customer behavior, sales trends, and music preferences.
+
+--------------------------------------------------------------------------------
+
+## 🛠️ Tools & Technologies
+
+* PostgreSQL
+* SQL (Structured Query Language)
+
+--------------------------------------------------------------------------------
+
+## 📂 Project Structure
+
+* **Music_Store_Data.sql** → Contains database tables and data
+* **Music_Store_Query.sql** → Contains all SQL queries used for analysis
+
+--------------------------------------------------------------------------------
+
+## ▶️ How to Run the Project
+
+1. Open PostgreSQL (pgAdmin or any SQL tool)
+2. Create a new database
+3. Import and run `data.sql` file
+4. Execute queries from `queries.sql` file
+
+--------------------------------------------------------------------------------
+
+## 📊 Key Analysis Performed
+
+* Identify top customers based on total spending
+* Analyze most popular music genres
+* Track sales distribution by country
+* Understand customer purchasing patterns
+* Retrieve artist and track-level insights
+
+--------------------------------------------------------------------------------
+
+## 🧠 Concepts Used
+
+* INNER JOIN (multiple table joins)
+* GROUP BY & ORDER BY
+* Aggregate functions (SUM, COUNT)
+* Filtering using WHERE clause
+* Subqueries (in some cases)
+
+--------------------------------------------------------------------------------
+
+## ⚠️ Important Note
+
+* Relationships between tables are handled using logical JOIN conditions.
+* Foreign key constraints were not initially defined in the dataset.
+
+--------------------------------------------------------------------------------
+
+## 🚀 Future Improvements
+
+* Add proper foreign key constraints
+* Create ER Diagram for better visualization
+* Optimize queries for performance
+* Convert project into dashboard using Power BI
+
+--------------------------------------------------------------------------------
+
+## ⭐ Acknowledgement
+
+This project is based on a sample music store dataset (Chinook Database) used for learning SQL and data analysis.
+
+-----------------------------------------------------------------------------
+
+## 📌 Author
+
+Nand Kishor Singh
+
+--------------------------------------------------------------------------------
+
+⭐ If you found this project useful, consider giving it a star!
